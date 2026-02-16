@@ -1,0 +1,208 @@
+# ============================================================================
+# ADAPTIVE QUIZ SYSTEM - .gitignore
+# ============================================================================
+
+# ============================================================================
+# BACKEND (Python/Flask)
+# ============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+myenv/
+
+# Flask
+instance/
+.webassets-cache
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/adaptive_quiz.db
+data/*.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# ============================================================================
+# FRONTEND (React)
+# ============================================================================
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
+/build
+/dist
+
+# React misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================================
+# MACHINE LEARNING / RL (Future Phase 3)
+# ============================================================================
+
+# Trained models
+models/trained/
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# Training logs
+logs/
+runs/
+tensorboard/
+mlruns/
+
+# Checkpoints
+checkpoints/
+*.ckpt
+
+# ============================================================================
+# DOCUMENTATION
+# ============================================================================
+
+# Generated docs
+docs/_build/
+docs/.doctrees/
+
+# ============================================================================
+# SYSTEM FILES
+# ============================================================================
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ============================================================================
+# PROJECT SPECIFIC
+# ============================================================================
+
+# Backup files
+*_old.py
+*_backup.py
+*.bak
+*_OLD.*
+*_BACKUP.*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Test data
+test_data/
+test_uploads/
+
+# User uploaded files (if any)
+uploads/
+
+# Session data
+flask_session/
+
+# Cache
+.cache/
+*.cache
+
+# ============================================================================
+# SECRETS & KEYS (IMPORTANT!)
+# ============================================================================
+
+# Never commit these!
+*.key
+*.pem
+*.cert
+secrets.json
+config_local.py
+settings_local.py
+
+# API keys
+.api_keys
+api_keys.txt
+
+# ============================================================================
+# EXTRAS
+# ============================================================================
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# pytest
+.pytest_cache/
+.tox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Profiling
+*.prof
